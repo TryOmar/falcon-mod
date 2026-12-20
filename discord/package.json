@@ -1,0 +1,7 @@
+{
+  "name": "falcon-mod-discord",
+  "version": "1.0.0",
+  "description": "Discord community folder for Falcon Mod",
+  "type": "module",
+  "private": true
+}

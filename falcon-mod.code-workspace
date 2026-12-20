@@ -1,0 +1,11 @@
+{
+  "folders": [
+    { "name": "Falcon Mod (Root)", "path": "." },
+    { "name": "App (Fabric Mod)", "path": "app" },
+    { "name": "Discord", "path": "discord" },
+    { "name": "Marketing", "path": "marketing" }
+  ],
+  "settings": {
+    "editor.formatOnSave": true
+  }
+}
